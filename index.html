@@ -1,0 +1,802 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pazhaverkadu Palm Tourism | Pulicat Lake, Tamil Nadu</title>
+    <meta name="description"
+        content="Experience the beauty of Pazhaverkadu Palm Tourism near Pulicat Lake, Tamil Nadu. Explore palm crafts, boat rides, flamingo watching, and village culture." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700;900&family=Inter:wght@300;400;500;600&family=Dancing+Script:wght@700&display=swap"
+        rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- ===== FLOATING LEAVES ===== -->
+    <div class="floating-leaves" aria-hidden="true">
+        <div class="leaf leaf-1">🌿</div>
+        <div class="leaf leaf-2">🍃</div>
+        <div class="leaf leaf-3">🌿</div>
+        <div class="leaf leaf-4">🍃</div>
+        <div class="leaf leaf-5">🌴</div>
+    </div>
+
+    <!-- ===== NAVBAR ===== -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-brand">
+            <span class="nav-title brand-palmula">Pa<svg class="brand-palm-icon" viewBox="0 0 32 54"
+                    xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                    <rect x="14" y="28" width="4" height="26" rx="2" fill="currentColor" />
+                    <ellipse cx="16" cy="28" rx="14" ry="5" fill="currentColor" transform="rotate(-28 16 28)" />
+                    <ellipse cx="16" cy="26" rx="13" ry="4.5" fill="currentColor" transform="rotate(28 16 26)" />
+                    <ellipse cx="16" cy="27" rx="12" ry="4" fill="currentColor" transform="rotate(0 16 27)" />
+                    <ellipse cx="16" cy="25" rx="12" ry="4" fill="currentColor" transform="rotate(-55 16 25)" />
+                    <ellipse cx="16" cy="25" rx="12" ry="4" fill="currentColor" transform="rotate(55 16 25)" />
+                </svg>mula</span>
+        </div>
+        <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+            <span></span><span></span><span></span>
+        </button>
+        <ul class="nav-links" id="navLinks">
+            <li><a href="#about">About</a></li>
+            <li><a href="#itinerary">Itinerary</a></li>
+            <li><a href="#activities">Activities</a></li>
+            <li><a href="#packages">Packages</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#booking" class="nav-cta">Book Now</a></li>
+        </ul>
+    </nav>
+
+    <!-- ===== HERO SECTION ===== -->
+    <section class="hero" id="home">
+        <div class="hero-bg" style="background-image: url('hero.png');"></div>
+        <div class="hero-overlay"></div>
+
+        <!-- Palm SVG Silhouettes -->
+        <svg class="hero-palm hero-palm-left" viewBox="0 0 200 400" xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true">
+            <path
+                d="M100 400 Q95 300 98 200 Q80 160 40 140 Q70 155 98 200 Q90 160 60 100 Q85 140 98 180 Q88 140 70 80 Q92 130 100 170 Q108 130 130 80 Q112 140 102 180 Q110 160 140 100 Q115 155 102 200 Q106 155 160 140 Q120 160 102 200 Q105 300 100 400Z"
+                fill="rgba(0,0,0,0.6)" />
+        </svg>
+        <svg class="hero-palm hero-palm-right" viewBox="0 0 200 400" xmlns="http://www.w3.org/2000/svg"
+            aria-hidden="true">
+            <path
+                d="M100 400 Q95 300 98 200 Q80 160 40 140 Q70 155 98 200 Q90 160 60 100 Q85 140 98 180 Q88 140 70 80 Q92 130 100 170 Q108 130 130 80 Q112 140 102 180 Q110 160 140 100 Q115 155 102 200 Q106 155 160 140 Q120 160 102 200 Q105 300 100 400Z"
+                fill="rgba(0,0,0,0.6)" />
+        </svg>
+
+        <div class="hero-content">
+            <p class="hero-tagline">Welcome to Paradise</p>
+            <h1 class="hero-title">Discover the Beauty of<br /><span>Pazhaverkadu Palm Tourism</span></h1>
+            <p class="hero-subtitle">Experience nature, culture, and traditional palm-based lifestyles near Pulicat
+                Lake.</p>
+            <div class="hero-buttons">
+                <a href="#booking" class="btn btn-primary" id="planTripBtn">🌴 Plan Your Trip</a>
+                <a href="#itinerary" class="btn btn-outline" id="viewItineraryBtn">🗺 View Itinerary</a>
+            </div>
+            <div class="hero-stats">
+                <div class="stat"><span class="stat-num">2000+</span><span class="stat-label">Visitors</span></div>
+                <div class="stat-divider"></div>
+                <div class="stat"><span class="stat-num">15+</span><span class="stat-label">Activities</span></div>
+                <div class="stat-divider"></div>
+                <div class="stat"><span class="stat-num">60km</span><span class="stat-label">From Chennai</span></div>
+            </div>
+        </div>
+
+        <a href="#about" class="hero-scroll" aria-label="Scroll down">
+            <div class="scroll-indicator">
+                <span></span>
+            </div>
+        </a>
+    </section>
+
+    <!-- ===== WAVE DIVIDER ===== -->
+    <div class="wave-divider wave-divider-top">
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,80 L0,80 Z" fill="#F5F1E9" />
+        </svg>
+    </div>
+
+    <!-- ===== ABOUT SECTION ===== -->
+    <section class="about section" id="about">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Our Story</span>
+                <h2 class="section-title">About Pazhaverkadu</h2>
+                <div class="title-leaf">🌿</div>
+            </div>
+            <div class="about-grid">
+                <div class="about-text reveal">
+                    <p class="about-desc">Pazhaverkadu (Pulicat) is a serene coastal village nestled between the vast
+                        Pulicat Lake and the Bay of Bengal in Tamil Nadu. Home to one of India's largest brackish water
+                        lagoons, this hidden gem is a paradise for nature lovers, birdwatchers, and culture enthusiasts
+                        alike.</p>
+                    <p class="about-desc">The local fishing communities have lived harmoniously with nature for
+                        centuries, mastering the art of palm leaf craftsmanship, traditional boat building, and
+                        sustainable fishing. The towering coconut palms that line the shores are not just a visual
+                        delight — they form the backbone of the local economy and culture.</p>
+                    <div class="about-badges">
+                        <span class="badge">🌿 Eco-Tourism</span>
+                        <span class="badge">🐦 UNESCO Wetland</span>
+                        <span class="badge">🎣 Fishing Heritage</span>
+                    </div>
+                </div>
+                <div class="about-image-wrap reveal">
+                    <img src="palms.png" alt="Coconut palms at Pazhaverkadu" class="about-img" loading="lazy" />
+                    <div class="about-img-badge">
+                        <span>🌴</span>
+                        <p>Pulicat Lake</p>
+                        <small>Tamil Nadu</small>
+                    </div>
+                </div>
+            </div>
+
+            <div class="highlight-cards">
+                <div class="h-card reveal">
+                    <div class="h-card-icon">🌴</div>
+                    <h3>Palm Leaf Craft Making</h3>
+                    <p>Learn the age-old art of weaving intricate baskets, fans, and decorative items from palm leaves
+                        with local artisans.</p>
+                </div>
+                <div class="h-card reveal">
+                    <div class="h-card-icon">⛪</div>
+                    <h3>Dutch Cemetery Pazhaverkadu</h3>
+                    <p>Explore the historic 17th-century Dutch Cemetery — ancient colonial tombstones with Dutch
+                        inscriptions, nestled among swaying palm trees at Pulicat.</p>
+                </div>
+                <div class="h-card reveal">
+                    <div class="h-card-icon">🐦</div>
+                    <h3>Flamingo Bird Watching</h3>
+                    <p>Witness thousands of flamingos and migratory birds in their natural habitat at one of South
+                        India's finest wetlands.</p>
+                </div>
+                <div class="h-card reveal">
+                    <div class="h-card-icon">🏝</div>
+                    <h3>Village Cultural Experience</h3>
+                    <p>Immerse yourself in the vibrant traditions, cuisine, and daily life of the ancient Pulicat
+                        fishing community.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== WAVE DIVIDER ===== -->
+    <div class="wave-divider wave-mid">
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0,40 C360,0 720,80 1080,40 C1260,20 1380,60 1440,40 L1440,80 L0,80 Z" fill="#1a3d2a" />
+        </svg>
+    </div>
+
+    <!-- ===== ITINERARY SECTION ===== -->
+    <section class="itinerary section section-dark" id="itinerary">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag light">Day Plan</span>
+                <h2 class="section-title light">1 Day Palm Tourism Experience</h2>
+                <div class="title-leaf">🌿</div>
+            </div>
+            <div class="timeline">
+                <div class="timeline-item reveal" data-time="8:30 AM">
+                    <div class="timeline-dot"><span>🌅</span></div>
+                    <div class="timeline-content">
+                        <span class="t-time">8:30 AM</span>
+                        <h3>Arrival &amp; Welcome Drink</h3>
+                        <p>Arrive at Pazhaverkadu and be greeted with a refreshing tender coconut water welcome drink as
+                            the morning breeze carries the scent of the lagoon.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal" data-time="9:00 AM">
+                    <div class="timeline-dot"><span>🌴</span></div>
+                    <div class="timeline-content">
+                        <span class="t-time">9:00 AM</span>
+                        <h3>Palm Tree Climbing Demo</h3>
+                        <p>Watch skilled local men demonstrate the traditional art of bare-handed palm tree climbing and
+                            coconut harvesting — a breathtaking spectacle.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal" data-time="10:30 AM">
+                    <div class="timeline-dot"><span>🎨</span></div>
+                    <div class="timeline-content">
+                        <span class="t-time">10:30 AM</span>
+                        <h3>Palm Craft Workshop</h3>
+                        <p>Get your hands busy! Join artisans in a hands-on workshop weaving palm leaf baskets, fans,
+                            and decorative souvenirs you can take home.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal" data-time="12:30 PM">
+                    <div class="timeline-dot"><span>🍽</span></div>
+                    <div class="timeline-content">
+                        <span class="t-time">12:30 PM</span>
+                        <h3>Traditional Lunch</h3>
+                        <p>Savour a delicious spread of authentic Tamil coastal cuisine — fresh fish curry, rice, and
+                            local delicacies served on banana leaves.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal" data-time="2:00 PM">
+                    <div class="timeline-dot"><span>⛪</span></div>
+                    <div class="timeline-content">
+                        <span class="t-time">2:00 PM</span>
+                        <h3>Dutch Cemetery Pazhaverkadu</h3>
+                        <p>Visit the historic 17th-century Dutch Cemetery — a remarkable colonial heritage site with
+                            ancient inscribed tombstones surrounded by swaying palm trees.</p>
+                    </div>
+                </div>
+                <div class="timeline-item reveal" data-time="4:30 PM">
+                    <div class="timeline-dot"><span>📸</span></div>
+                    <div class="timeline-content">
+                        <span class="t-time">4:30 PM</span>
+                        <h3>Sunset Photography</h3>
+                        <p>Golden hour at Pulicat Lake is magical. Capture stunning silhouettes of palm trees and
+                            fishing boats reflected in the glowing sunset waters.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== WAVE DIVIDER ===== -->
+    <div class="wave-divider wave-mid-2">
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0,40 C240,80 480,0 720,40 C960,80 1200,0 1440,40 L1440,0 L0,0 Z" fill="#1a3d2a" />
+        </svg>
+    </div>
+
+    <!-- ===== ACTIVITIES SECTION ===== -->
+    <section class="activities section" id="activities">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Explore</span>
+                <h2 class="section-title">Palm Activities</h2>
+                <div class="title-leaf">🌿</div>
+                <p class="section-sub">Immerse yourself in the unique palm-based culture of Pazhaverkadu</p>
+            </div>
+            <div class="activities-grid">
+                <div class="activity-card reveal">
+                    <div class="activity-img-wrap">
+                        <img src="village.png" alt="Palm craft experience" loading="lazy" />
+                        <div class="activity-overlay">
+                            <a href="#booking" class="activity-book-btn">Book Now</a>
+                        </div>
+                    </div>
+                    <div class="activity-body">
+                        <span class="activity-tag">Craft</span>
+                        <h3>🌴 Palm Craft Experience</h3>
+                        <p>Create beautiful handmade items using dried palm leaves under the guidance of master
+                            artisans. A perfect souvenir craft session.</p>
+                        <div class="activity-meta">
+                            <span>⏱ 2 Hours</span>
+                            <span>👥 All Ages</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="activity-card reveal">
+                    <div class="activity-img-wrap">
+                        <img src="dutch_cemetery.png" alt="Dutch Cemetery Pazhaverkadu" loading="lazy" />
+                        <div class="activity-overlay">
+                            <a href="#booking" class="activity-book-btn">Book Now</a>
+                        </div>
+                    </div>
+                    <div class="activity-body">
+                        <span class="activity-tag">Heritage</span>
+                        <h3>⛪ Dutch Cemetery Pazhaverkadu</h3>
+                        <p>Explore the historic 17th-century Dutch Cemetery at Pazhaverkadu — a silent testament to the
+                            Dutch colonial era with ancient tombstones and rare inscriptions.</p>
+                        <div class="activity-meta">
+                            <span>⏱ 1 Hour</span>
+                            <span>👥 All Ages</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="activity-card reveal">
+                    <div class="activity-img-wrap">
+                        <img src="beach_sunset.png" alt="Beach Sunset at Pulicat" loading="lazy" />
+                        <div class="activity-overlay">
+                            <a href="#booking" class="activity-book-btn">Book Now</a>
+                        </div>
+                    </div>
+                    <div class="activity-body">
+                        <span class="activity-tag">History</span>
+                        <h3>� Dutch Cemetery Documentary</h3>
+                        <p>Join a guided documentary-style tour of the Dutch Cemetery in Pazhaverkadu, uncovering the
+                            colonial history, maritime legends, and cultural significance of Pulicat.</p>
+                        <div class="activity-meta">
+                            <span>⏱ 1.5 Hours</span>
+                            <span>👥 All Ages</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="activity-card reveal">
+                    <div class="activity-img-wrap">
+                        <img src="flamingos.png" alt="Eco village walk" loading="lazy" />
+                        <div class="activity-overlay">
+                            <a href="#booking" class="activity-book-btn">Book Now</a>
+                        </div>
+                    </div>
+                    <div class="activity-body">
+                        <span class="activity-tag">Nature</span>
+                        <h3>🚶 Eco Village Walk</h3>
+                        <p>Stroll through the ancient streets of Pazhaverkadu village, meeting local fishermen, visiting
+                            the 400-year-old Dutch fort, and birdwatching at the lagoon.</p>
+                        <div class="activity-meta">
+                            <span>⏱ 2.5 Hours</span>
+                            <span>👥 All Ages</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== WAVE DIVIDER ===== -->
+    <div class="wave-divider wave-pkg">
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none" xmlns="http://www.w3.org/2000/svg">
+            <path d="M0,0 C360,80 720,0 1080,40 C1260,60 1380,20 1440,40 L1440,80 L0,80 Z" fill="#f5ede0" />
+        </svg>
+    </div>
+
+    <!-- ===== PACKAGES SECTION ===== -->
+    <section class="packages section section-warm" id="packages">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Pricing</span>
+                <h2 class="section-title">Tour Packages</h2>
+                <div class="title-leaf">🌿</div>
+                <p class="section-sub">Choose the perfect package for your Pazhaverkadu adventure</p>
+            </div>
+            <div class="packages-grid">
+                <div class="pkg-card reveal">
+                    <div class="pkg-header">
+                        <div class="pkg-icon">🌅</div>
+                        <h3>Half Day Tour</h3>
+                        <p class="pkg-duration">4–5 Hours</p>
+                    </div>
+                    <div class="pkg-price">
+                        <span class="price">₹1,500</span>
+                        <span class="per">/ person</span>
+                    </div>
+                    <ul class="pkg-features">
+                        <li>✅ Village Walk</li>
+                        <li>✅ Palm Craft Demo</li>
+                        <li>✅ Boat Ride on Pulicat</li>
+                        <li>✅ Welcome Coconut Drink</li>
+                        <li>✅ Guide Assistance</li>
+                        <li class="disabled">❌ Traditional Lunch</li>
+                        <li class="disabled">❌ Cultural Performance</li>
+                    </ul>
+                    <a href="#booking" class="btn btn-pkg">Book Half Day</a>
+                </div>
+
+                <div class="pkg-card pkg-featured reveal">
+                    <div class="pkg-popular">Most Popular</div>
+                    <div class="pkg-header">
+                        <div class="pkg-icon">🌴</div>
+                        <h3>Full Day Tour</h3>
+                        <p class="pkg-duration">8–9 Hours</p>
+                    </div>
+                    <div class="pkg-price">
+                        <span class="price">₹3,000</span>
+                        <span class="per">/ person</span>
+                    </div>
+                    <ul class="pkg-features">
+                        <li>✅ All Activities Included</li>
+                        <li>✅ Traditional Tamil Lunch</li>
+                        <li>✅ Cultural Performance</li>
+                        <li>✅ Palm Craft Workshop</li>
+                        <li>✅ Sunset Photography</li>
+                        <li>✅ Boat Ride + Birdwatching</li>
+                        <li>✅ Take-home Palm Craft</li>
+                    </ul>
+                    <a href="#booking" class="btn btn-pkg btn-pkg-primary">Book Full Day</a>
+                </div>
+
+                <div class="pkg-card reveal">
+                    <div class="pkg-header">
+                        <div class="pkg-icon">🎓</div>
+                        <h3>Group Tour</h3>
+                        <p class="pkg-duration">Custom Duration</p>
+                    </div>
+                    <div class="pkg-price">
+                        <span class="price">Custom</span>
+                        <span class="per">pricing</span>
+                    </div>
+                    <ul class="pkg-features">
+                        <li>✅ School &amp; College Tours</li>
+                        <li>✅ Custom Itinerary</li>
+                        <li>✅ Min. 15 Persons</li>
+                        <li>✅ Special Group Discounts</li>
+                        <li>✅ Educational Programs</li>
+                        <li>✅ Photography Sessions</li>
+                        <li>✅ Flexible Scheduling</li>
+                    </ul>
+                    <a href="https://wa.me/917639510330" class="btn btn-pkg" target="_blank"
+                        rel="noopener noreferrer">📞 Contact Us</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== LOCATION SECTION ===== -->
+    <section class="location section" id="location">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Find Us</span>
+                <h2 class="section-title">How to Reach Us</h2>
+                <div class="title-leaf">🌿</div>
+            </div>
+            <div class="location-grid">
+                <div class="location-info reveal">
+                    <div class="loc-detail">
+                        <div class="loc-icon">📍</div>
+                        <div>
+                            <h4>Address</h4>
+                            <p>Pazhaverkadu (Pulicat), Tiruvallur District,<br />Tamil Nadu — 601 205</p>
+                        </div>
+                    </div>
+                    <div class="loc-detail">
+                        <div class="loc-icon">🚗</div>
+                        <div>
+                            <h4>By Road</h4>
+                            <p>Chennai → 60 km (NH 35, ~1.5 hrs)<br />Tirupati → 90 km (~2.5 hrs)</p>
+                        </div>
+                    </div>
+                    <div class="loc-detail">
+                        <div class="loc-icon">🚂</div>
+                        <div>
+                            <h4>By Train</h4>
+                            <p>Nearest Railway Station: Ponneri (25 km)<br />Auto/Cab available from station</p>
+                        </div>
+                    </div>
+                    <div class="loc-detail">
+                        <div class="loc-icon">✈️</div>
+                        <div>
+                            <h4>By Air</h4>
+                            <p>Chennai International Airport → 70 km<br />Cab services available</p>
+                        </div>
+                    </div>
+                    <div class="loc-detail">
+                        <div class="loc-icon">📞</div>
+                        <div>
+                            <h4>Contact</h4>
+                            <p>+91 7639510330<br />vishakamuthu2007@gmail.com</p>
+                        </div>
+                    </div>
+                    <a href="https://maps.google.com/?q=Pazhaverkadu,Pulicat,Tamil+Nadu" target="_blank"
+                        rel="noopener noreferrer" class="btn btn-primary btn-directions">
+                        🗺 Get Directions
+                    </a>
+                </div>
+                <div class="map-wrap reveal">
+                    <iframe title="Pazhaverkadu Location Map"
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d31141.4563!2d80.0617!3d13.4175!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a5290e24e55dd79%3A0x2df07e42498f7d21!2sPulicat%2C%20Tamil%20Nadu!5e0!3m2!1sen!2sin!4v1700000000000!5m2!1sen!2sin"
+                        loading="lazy" allowfullscreen="" referrerpolicy="no-referrer-when-downgrade">
+                    </iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== GALLERY SECTION ===== -->
+    <section class="gallery section section-warm" id="gallery">
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag">Visual Journey</span>
+                <h2 class="section-title">Photo Gallery</h2>
+                <div class="title-leaf">🌿</div>
+                <p class="section-sub">A glimpse of paradise awaiting you at Pazhaverkadu</p>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item gallery-large reveal" data-src="hero.png"
+                    data-caption="Pulicat Lake at Sunset">
+                    <img src="hero.png" alt="Pulicat Lake aerial view at sunset" loading="lazy" />
+                    <div class="gallery-overlay">
+                        <span class="gallery-zoom">🔍</span>
+                        <p>Pulicat Lake Sunset</p>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-src="flamingos.png" data-caption="Flamingos at Pulicat Lake">
+                    <img src="flamingos.png" alt="Flamingos at Pulicat Lake" loading="lazy" />
+                    <div class="gallery-overlay">
+                        <span class="gallery-zoom">🔍</span>
+                        <p>Flamingo Flocks</p>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-src="boat.png" data-caption="Traditional Catamaran Boat Ride">
+                    <img src="boat.png" alt="Traditional boat ride on Pulicat Lake" loading="lazy" />
+                    <div class="gallery-overlay">
+                        <span class="gallery-zoom">🔍</span>
+                        <p>Catamaran Boat Ride</p>
+                    </div>
+                </div>
+                <div class="gallery-item reveal" data-src="palms.png" data-caption="Coconut Palm Trails">
+                    <img src="palms.png" alt="Coconut palm tree trail" loading="lazy" />
+                    <div class="gallery-overlay">
+                        <span class="gallery-zoom">🔍</span>
+                        <p>Palm Tree Trails</p>
+                    </div>
+                </div>
+                <div class="gallery-item gallery-tall reveal" data-src="village.png"
+                    data-caption="Village Life & Palm Crafts">
+                    <img src="village.png" alt="Village life and palm crafts" loading="lazy" />
+                    <div class="gallery-overlay">
+                        <span class="gallery-zoom">🔍</span>
+                        <p>Village Craft Life</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== LIGHTBOX ===== -->
+    <div class="lightbox" id="lightbox" role="dialog" aria-modal="true" aria-label="Image lightbox">
+        <button class="lightbox-close" id="lightboxClose" aria-label="Close lightbox">✕</button>
+        <button class="lightbox-prev" id="lightboxPrev" aria-label="Previous image">‹</button>
+        <button class="lightbox-next" id="lightboxNext" aria-label="Next image">›</button>
+        <div class="lightbox-content">
+            <img id="lightboxImg" src="" alt="" />
+            <p id="lightboxCaption"></p>
+        </div>
+    </div>
+
+    <!-- ===== BOOKING SECTION ===== -->
+    <section class="booking section section-dark" id="booking">
+        <div class="booking-palm-bg" aria-hidden="true"></div>
+        <div class="container">
+            <div class="section-header reveal">
+                <span class="section-tag light">Reserve Your Spot</span>
+                <h2 class="section-title light">Book Your Experience</h2>
+                <div class="title-leaf">🌿</div>
+                <p class="section-sub light">Fill in the details below and we'll confirm your booking within 24 hours
+                </p>
+            </div>
+            <div class="booking-wrap">
+                <form class="booking-form reveal" id="bookingForm" novalidate>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="name">Full Name</label>
+                            <div class="input-wrap">
+                                <span class="input-icon">👤</span>
+                                <input type="text" id="name" name="name" placeholder="Your full name" required
+                                    autocomplete="name" />
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <div class="input-wrap">
+                                <span class="input-icon">📱</span>
+                                <input type="tel" id="phone" name="phone" placeholder="+91 98765 43210" required
+                                    autocomplete="tel" />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="email">Email Address</label>
+                            <div class="input-wrap">
+                                <span class="input-icon">📧</span>
+                                <input type="email" id="email" name="email" placeholder="you@example.com" required
+                                    autocomplete="email" />
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="people">Number of People</label>
+                            <div class="input-wrap">
+                                <span class="input-icon">👥</span>
+                                <input type="number" id="people" name="people" placeholder="e.g. 4" min="1" max="100"
+                                    required />
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label for="date">Preferred Date</label>
+                            <div class="input-wrap">
+                                <span class="input-icon">📅</span>
+                                <input type="date" id="date" name="date" required />
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="package">Package Type</label>
+                            <div class="input-wrap">
+                                <span class="input-icon">🌴</span>
+                                <select id="package" name="package" required>
+                                    <option value="" disabled selected>Select a package</option>
+                                    <option value="half">Half Day Tour — ₹1,500/person</option>
+                                    <option value="full">Full Day Tour — ₹3,000/person</option>
+                                    <option value="group">Group Tour — Custom Pricing</option>
+                                </select>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="form-group form-full">
+                        <label for="message">Special Requests (optional)</label>
+                        <div class="input-wrap">
+                            <textarea id="message" name="message"
+                                placeholder="Any dietary requirements, accessibility needs, or special requests..."
+                                rows="3"></textarea>
+                        </div>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-book" id="bookSubmitBtn">
+                        🌴 Book Your Experience
+                    </button>
+                    <p class="form-note">🔒 Your data is safe with us. No spam, ever.</p>
+                </form>
+
+                <div class="booking-success" id="bookingSuccess" hidden>
+                    <div class="success-icon">🌴</div>
+                    <h3>Booking Request Received!</h3>
+                    <p>Thank you! We'll confirm your booking within 24 hours via phone or email.</p>
+                    <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer"
+                        class="btn btn-outline">💬 Chat on WhatsApp</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="footer" id="contact">
+        <!-- Palm Silhouette Decoration -->
+        <div class="footer-palms" aria-hidden="true">
+            <svg class="footer-palm-svg footer-palm-l" viewBox="0 0 150 350" xmlns="http://www.w3.org/2000/svg">
+                <rect x="70" y="150" width="10" height="200" fill="rgba(255,255,255,0.08)" rx="5" />
+                <ellipse cx="75" cy="150" rx="60" ry="25" fill="rgba(255,255,255,0.06)"
+                    transform="rotate(-20 75 150)" />
+                <ellipse cx="75" cy="140" rx="55" ry="22" fill="rgba(255,255,255,0.06)" transform="rotate(15 75 140)" />
+                <ellipse cx="75" cy="145" rx="50" ry="20" fill="rgba(255,255,255,0.06)" transform="rotate(40 75 145)" />
+                <ellipse cx="75" cy="145" rx="50" ry="20" fill="rgba(255,255,255,0.06)"
+                    transform="rotate(-40 75 145)" />
+                <ellipse cx="75" cy="155" rx="55" ry="22" fill="rgba(255,255,255,0.06)" transform="rotate(0 75 155)" />
+            </svg>
+            <svg class="footer-palm-svg footer-palm-r" viewBox="0 0 150 350" xmlns="http://www.w3.org/2000/svg">
+                <rect x="70" y="150" width="10" height="200" fill="rgba(255,255,255,0.08)" rx="5" />
+                <ellipse cx="75" cy="150" rx="60" ry="25" fill="rgba(255,255,255,0.06)"
+                    transform="rotate(-20 75 150)" />
+                <ellipse cx="75" cy="140" rx="55" ry="22" fill="rgba(255,255,255,0.06)" transform="rotate(15 75 140)" />
+                <ellipse cx="75" cy="145" rx="50" ry="20" fill="rgba(255,255,255,0.06)" transform="rotate(40 75 145)" />
+                <ellipse cx="75" cy="145" rx="50" ry="20" fill="rgba(255,255,255,0.06)"
+                    transform="rotate(-40 75 145)" />
+                <ellipse cx="75" cy="155" rx="55" ry="22" fill="rgba(255,255,255,0.06)" transform="rotate(0 75 155)" />
+            </svg>
+        </div>
+
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <div class="brand-logo">🌴</div>
+                    <h3>Pazhaverkadu Palm Tourism</h3>
+                    <p>Experience the timeless beauty of Pulicat Lake, traditional palm crafts, and authentic coastal
+                        culture in Tamil Nadu's hidden eco-paradise.</p>
+                    <div class="social-links">
+                        <a href="#" class="social-icon" aria-label="Instagram" title="Follow us on Instagram">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z" />
+                            </svg>
+                        </a>
+                        <a href="https://wa.me/919876543210" class="social-icon" aria-label="WhatsApp"
+                            title="Chat on WhatsApp">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z" />
+                            </svg>
+                        </a>
+                        <a href="#" class="social-icon" aria-label="Facebook" title="Follow us on Facebook">
+                            <svg viewBox="0 0 24 24" fill="currentColor">
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                            </svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#itinerary">Itinerary</a></li>
+                        <li><a href="#activities">Activities</a></li>
+                        <li><a href="#packages">Packages</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#booking">Book Now</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links-col">
+                    <h4>Experiences</h4>
+                    <ul>
+                        <li><a href="#activities">Palm Craft Making</a></li>
+                        <li><a href="#activities">Dutch Cemetery Tour</a></li>
+                        <li><a href="#activities">Bird Watching</a></li>
+                        <li><a href="#activities">Village Walk</a></li>
+                        <li><a href="#activities">Dutch Cemetery Documentary</a></li>
+                        <li><a href="#activities">Sunset Photography</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact-col">
+                    <h4>Contact</h4>
+                    <p>📍 Pazhaverkadu (Pulicat),<br />Tamil Nadu — 601 205</p>
+                    <p>📞 <a href="tel:+917639510330">+91 7639510330</a></p>
+                    <p>📧 <a href="mailto:info@vishakamuthu2007@gmail.com">vishakamuthu2007@gmail.com</a></p>
+                    <p>🕐 Mon – Sun: 7:00 AM – 6:00 PM</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-wave" aria-hidden="true">🌊🌴🌊</div>
+                <p>© 2026 Pazhaverkadu Palm Tourism. Made with 🌴 in Tamil Nadu.</p>
+                <p class="footer-sub">Promoting eco-tourism & sustainable village culture near Pulicat Lake</p>
+            </div>
+        </div>
+    </footer>
+    <script src="script.js"></script>
+    <script type="module">
+
+        import { initializeApp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-app.js";
+        import { getFirestore, collection, addDoc, serverTimestamp } from "https://www.gstatic.com/firebasejs/10.7.1/firebase-firestore.js";
+
+        const firebaseConfig = {
+            apiKey: "AIzaSyCsRDEwYA9L-t7yIpEfg5vWz_t-ewtH8kY",
+            authDomain: "palmula-tourism.firebaseapp.com",
+            projectId: "palmula-tourism",
+            storageBucket: "palmula-tourism.firebasestorage.app",
+            messagingSenderId: "959217479484",
+            appId: "1:959217479484:web:9e390a603a696501937839"
+        };
+
+        const app = initializeApp(firebaseConfig);
+        const db = getFirestore(app);
+
+        const form = document.getElementById("bookingForm");
+        const successBox = document.getElementById("bookingSuccess");
+        const submitBtn = document.getElementById("bookSubmitBtn");
+
+        form.addEventListener("submit", async (e) => {
+
+            e.preventDefault();
+
+            submitBtn.disabled = true;
+            submitBtn.innerText = "Saving Booking...";
+
+            const bookingData = {
+                name: document.getElementById("name").value,
+                phone: document.getElementById("phone").value,
+                email: document.getElementById("email").value,
+                people: parseInt(document.getElementById("people").value),
+                date: document.getElementById("date").value,
+                package: document.getElementById("package").value,
+                message: document.getElementById("message").value || "",
+                createdAt: serverTimestamp()
+            };
+
+            try {
+
+                await addDoc(collection(db, "bookings"), bookingData);
+
+                console.log("Booking stored:", bookingData);
+
+                form.reset();
+                form.style.display = "none";
+                successBox.hidden = false;
+
+            } catch (error) {
+
+                console.error("Firebase Error:", error);
+                alert("Booking failed. Check console.");
+
+            }
+
+            submitBtn.disabled = false;
+            submitBtn.innerText = "🌴 Book Your Experience";
+
+        });
+
+    </script>
+</body>
+
+</html>
